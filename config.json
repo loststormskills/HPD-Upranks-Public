@@ -1,0 +1,120 @@
+{
+  "bot_token": "",
+  "guild_id": 1505963428756459801,
+  "promotion_log_channel_id": 1505963436448678105,
+  "loa_request_channel_id": 1505963434087419908,
+  "rank_request_channel_id": 1505963433055490081,
+  "inactivity_log_channel_id": 1505963437023428650,
+  "shift_log_channel_id": 1505963434087419906,
+  "roles": {
+    "age_13_17": 1505963428756459803,
+    "age_18_plus": 1505963428756459802,
+    "on_shift": 1505963429314302117,
+    "on_loa": 1505963428756459808,
+    "inactivity_warning_1": 1505963428777300095,
+    "inactivity_warning_2": 1505963428777300096,
+    "shift_hpd": 1505963428962111525,
+    "shift_sek": 1505963428962111524,
+    "shift_kripo": 1505963428962111523,
+    "shift_instructor": 1505963428962111522,
+    "shift_personenschutz": 0,
+    "presidency": 1505963429385474135,
+    "direktorat": 1401580675378708550,
+    "landespolizei": 1505963428962111525,
+    "leitungsebene": 1505963429385474130
+  },
+  "ranks": [
+    {
+      "role_id": 1505963429247320104,
+      "name": "Polizeimeister Anwärter:in",
+      "next_role_id": 1505963429247320105,
+      "streak_required": 1,
+      "requires_trainings": true
+    },
+    {
+      "role_id": 1505963429247320105,
+      "name": "Polizeimeister:in",
+      "next_role_id": 1505963429247320106,
+      "streak_required": 2,
+      "requires_trainings": false
+    },
+    {
+      "role_id": 1505963429247320106,
+      "name": "Polizeiobermeister:in",
+      "next_role_id": 1505963429247320107,
+      "streak_required": 2,
+      "requires_trainings": false
+    },
+    {
+      "role_id": 1505963429247320107,
+      "name": "Polizeihauptmeister:in I",
+      "next_role_id": 1505963429247320108,
+      "streak_required": 3,
+      "requires_trainings": false
+    },
+    {
+      "role_id": 1505963429247320108,
+      "name": "Polizeihauptmeister:in II",
+      "next_role_id": 1505963429247320109,
+      "streak_required": 3,
+      "requires_trainings": false
+    },
+    {
+      "role_id": 1505963429247320109,
+      "name": "Polizeikommissar Anwärter:in",
+      "next_role_id": 1505963429247320110,
+      "streak_required": 3,
+      "requires_trainings": false
+    },
+    {
+      "role_id": 1505963429247320110,
+      "name": "Polizeikommissar:in",
+      "next_role_id": 1505963429247320111,
+      "streak_required": 3,
+      "requires_trainings": false
+    },
+    {
+      "role_id": 1505963429247320111,
+      "name": "Polizeioberkommissar:in",
+      "next_role_id": 1505963429247320112,
+      "streak_required": 4,
+      "requires_trainings": false
+    },
+    {
+      "role_id": 1505963429247320112,
+      "name": "Polizeihauptkommissar:in I",
+      "next_role_id": 1505963429247320113,
+      "streak_required": 4,
+      "requires_trainings": false
+    },
+    {
+      "role_id": 1505963429247320113,
+      "name": "Polizeihauptkommissar:in II",
+      "next_role_id": 1505963429314302112,
+      "streak_required": 5,
+      "requires_trainings": false
+    },
+    {
+      "role_id": 1505963429314302112,
+      "name": "Erste:r Polizeihauptkommissar:in",
+      "next_role_id": null,
+      "streak_required": null,
+      "requires_trainings": false
+    }
+  ],
+  "required_trainings": [
+    1509900183528280125,
+    1495377258628775998,
+    1377027098983530506,
+    1326250168940761159,
+    1326249536657559592,
+    1326249568756695041,
+    1377027249496260810,
+    1170842061344362589,
+    1170842061344362591,
+    1170842061344362588,
+    1457347030509817898,
+    1457347399369490533,
+    1457347375050915850
+  ]
+}
